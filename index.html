@@ -79,7 +79,10 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
 .hero h1 { font-size: clamp(2.25rem, 4.5vw, 3.25rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 1.25rem; color: var(--white); }
 .hero h1 em { font-style: normal; color: var(--amber); }
 .hero-sub { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.7; margin-bottom: 2rem; max-width: 460px; }
-.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.hero-actions { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1rem; }
+.hero-actions a { text-align: center; }
+#content-cs .hero-actions { grid-auto-flow: row; }
+@media (max-width: 480px) { .hero-actions { display: grid; grid-auto-flow: row; } }
 
 .concept-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius-lg); padding: 2rem 1.75rem; }
 .concept-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 1.5rem; }
@@ -90,7 +93,8 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
 .concept-step-title { font-size: 14px; font-weight: 600; color: var(--white); margin-bottom: 2px; }
 .concept-step-desc { font-size: 13px; color: rgba(255,255,255,0.6); line-height: 1.45; }
 
-.tagline-strip { background: var(--green); color: var(--white); padding: 0.875rem 0; text-align: center; font-size: 14px; font-weight: 500; letter-spacing: 0.06em; }
+.tagline-strip { background: var(--green); color: var(--white); padding: 0.875rem 0; text-align: center; font-size: 21px; font-weight: 500; letter-spacing: 0.06em; }
+@media (max-width: 768px) { .tagline-strip { font-size: 16px; } }
 
 section { padding: 5rem 0; }
 section.alt { background: var(--green-tint); }
@@ -103,8 +107,8 @@ section.alt { background: var(--green-tint); }
 .about-bullets li { display: flex; gap: 0.875rem; align-items: flex-start; }
 .about-bullet-icon { width: 40px; height: 40px; border-radius: var(--radius-md); background: var(--green-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .about-bullet-icon svg { width: 20px; height: 20px; stroke: var(--green-dark); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.about-bullet-title { font-size: 15px; font-weight: 600; color: var(--green-deep); margin-bottom: 2px; }
-.about-bullet-desc { font-size: 13.5px; color: var(--text-soft); line-height: 1.55; }
+.about-bullet-title { font-size: 17px; font-weight: 600; color: var(--green-deep); margin-bottom: 2px; }
+.about-bullet-desc { font-size: 16px; color: var(--text-mid); line-height: 1.8; }
 .about-right h2 { font-size: clamp(2rem, 3.5vw, 2.75rem); font-weight: 700; color: var(--green-deep); line-height: 1.2; margin-bottom: 1rem; }
 .about-right p { font-size: 16px; color: var(--text-mid); line-height: 1.8; margin-bottom: 1rem; }
 .about-right p:last-child { margin-bottom: 0; }
@@ -529,7 +533,7 @@ footer { background: var(--green-deep); color: rgba(255,255,255,0.65); padding: 
       <div class="footer-col"><h4>Programme</h4><a href="#about">About Us</a><a href="#workflow">How It Works</a><a href="#pilot">2026 Pilot</a><a href="#tools">Tools</a><a href="#research">For Research</a></div>
       <div class="footer-col"><h4>Contact</h4><a href="mailto:martin.tusl@climamonitor.com">Email</a><a href="https://www.linkedin.com/company/climamonitor/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/climamonitor/" target="_blank" rel="noopener">Facebook</a></div>
     </div>
-    <div class="footer-bottom"><p>&#169; 2026 ClimaMonitor s.r.o. &#183; Founded in the Czech Republic</p></div>
+    <div class="footer-bottom"><p>&#169; 2026 ClimaMonitor s.r.o. &#183; Founded in the Czech Republic in 2025</p></div>
   </div>
 </footer>
 
@@ -717,7 +721,7 @@ footer { background: var(--green-deep); color: rgba(255,255,255,0.65); padding: 
       <div class="footer-col"><h4>Program</h4><a href="#cs-about">O projektu</a><a href="#cs-workflow">Jak to funguje</a><a href="#cs-pilot">2026 Pilot</a><a href="#cs-tools">Nástroje</a><a href="#cs-research">Pro výzkumníky</a></div>
       <div class="footer-col"><h4>Kontakt</h4><a href="mailto:martin.tusl@climamonitor.com">E-mail</a><a href="https://www.linkedin.com/company/climamonitor/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/climamonitor/" target="_blank" rel="noopener">Facebook</a></div>
     </div>
-    <div class="footer-bottom"><p>&#169; 2026 ClimaMonitor s.r.o. &#183; Founded in the Czech Republic</p></div>
+    <div class="footer-bottom"><p>&#169; 2026 ClimaMonitor s.r.o. &#183; Founded in the Czech Republic in 2025</p></div>
   </div>
 </footer>
 
